@@ -1,0 +1,52 @@
+{
+  "authError": {
+    "response": {
+      "errors": [
+        {
+          "code": "111100",
+          "message": "Invalid access token"
+        }
+      ]
+    }
+  },
+  "rateLimitError": {
+    "response": {
+      "errors": [
+        {
+          "code": "111210",
+          "message": "Rate limit exceeded. Please retry after some time."
+        }
+      ]
+    }
+  },
+  "invalidAddressError": {
+    "response": {
+      "errors": [
+        {
+          "code": "120100",
+          "message": "Invalid address. The postal code 99999 is not valid for the city and state combination."
+        }
+      ]
+    }
+  },
+  "serviceUnavailableError": {
+    "response": {
+      "errors": [
+        {
+          "code": "120500",
+          "message": "The requested service is unavailable between the selected locations."
+        }
+      ]
+    }
+  },
+  "serverError": {
+    "response": {
+      "errors": [
+        {
+          "code": "999999",
+          "message": "Internal server error. Please try again later."
+        }
+      ]
+    }
+  }
+}

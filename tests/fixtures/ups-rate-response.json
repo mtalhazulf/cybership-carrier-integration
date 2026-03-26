@@ -1,0 +1,176 @@
+{
+  "RateResponse": {
+    "Response": {
+      "ResponseStatus": {
+        "Code": "1",
+        "Description": "Success"
+      },
+      "Alert": [
+        {
+          "Code": "110971",
+          "Description": "Your invoice may vary from the displayed reference rates"
+        }
+      ],
+      "TransactionReference": {
+        "CustomerContext": "test-order-123"
+      }
+    },
+    "RatedShipment": [
+      {
+        "Service": {
+          "Code": "03",
+          "Description": "UPS Ground"
+        },
+        "RatedShipmentAlert": [
+          {
+            "Code": "110971",
+            "Description": "Your invoice may vary from the displayed reference rates"
+          }
+        ],
+        "BillingWeight": {
+          "UnitOfMeasurement": {
+            "Code": "LBS",
+            "Description": "Pounds"
+          },
+          "Weight": "5.0"
+        },
+        "TransportationCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "12.35"
+        },
+        "ServiceOptionsCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "0.00"
+        },
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "12.35"
+        },
+        "GuaranteedDelivery": {
+          "BusinessDaysInTransit": "5"
+        },
+        "ItemizedCharges": [
+          {
+            "Code": "376",
+            "Description": "Fuel Surcharge",
+            "CurrencyCode": "USD",
+            "MonetaryValue": "1.85"
+          }
+        ]
+      },
+      {
+        "Service": {
+          "Code": "12",
+          "Description": "UPS 3 Day Select"
+        },
+        "BillingWeight": {
+          "UnitOfMeasurement": {
+            "Code": "LBS",
+            "Description": "Pounds"
+          },
+          "Weight": "5.0"
+        },
+        "TransportationCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "22.50"
+        },
+        "ServiceOptionsCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "0.00"
+        },
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "22.50"
+        },
+        "GuaranteedDelivery": {
+          "BusinessDaysInTransit": "3"
+        },
+        "ItemizedCharges": [
+          {
+            "Code": "376",
+            "Description": "Fuel Surcharge",
+            "CurrencyCode": "USD",
+            "MonetaryValue": "3.38"
+          }
+        ]
+      },
+      {
+        "Service": {
+          "Code": "02",
+          "Description": "UPS 2nd Day Air"
+        },
+        "BillingWeight": {
+          "UnitOfMeasurement": {
+            "Code": "LBS",
+            "Description": "Pounds"
+          },
+          "Weight": "5.0"
+        },
+        "TransportationCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "35.80"
+        },
+        "ServiceOptionsCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "0.00"
+        },
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "35.80"
+        },
+        "GuaranteedDelivery": {
+          "BusinessDaysInTransit": "2"
+        },
+        "ItemizedCharges": [
+          {
+            "Code": "376",
+            "Description": "Fuel Surcharge",
+            "CurrencyCode": "USD",
+            "MonetaryValue": "5.37"
+          },
+          {
+            "Code": "375",
+            "Description": "Residential Surcharge",
+            "CurrencyCode": "USD",
+            "MonetaryValue": "4.25"
+          }
+        ]
+      },
+      {
+        "Service": {
+          "Code": "01",
+          "Description": "UPS Next Day Air"
+        },
+        "BillingWeight": {
+          "UnitOfMeasurement": {
+            "Code": "LBS",
+            "Description": "Pounds"
+          },
+          "Weight": "5.0"
+        },
+        "TransportationCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "68.45"
+        },
+        "ServiceOptionsCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "0.00"
+        },
+        "TotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "68.45"
+        },
+        "GuaranteedDelivery": {
+          "BusinessDaysInTransit": "1",
+          "DeliveryByTime": "10:30 A.M."
+        },
+        "ItemizedCharges": {
+          "Code": "376",
+          "Description": "Fuel Surcharge",
+          "CurrencyCode": "USD",
+          "MonetaryValue": "10.27"
+        }
+      }
+    ]
+  }
+}

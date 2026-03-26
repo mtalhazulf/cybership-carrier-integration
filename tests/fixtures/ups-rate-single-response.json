@@ -1,0 +1,41 @@
+{
+  "RateResponse": {
+    "Response": {
+      "ResponseStatus": {
+        "Code": "1",
+        "Description": "Success"
+      },
+      "TransactionReference": {
+        "CustomerContext": "single-rate-test"
+      }
+    },
+    "RatedShipment": {
+      "Service": {
+        "Code": "03",
+        "Description": "UPS Ground"
+      },
+      "BillingWeight": {
+        "UnitOfMeasurement": {
+          "Code": "LBS",
+          "Description": "Pounds"
+        },
+        "Weight": "10.0"
+      },
+      "TransportationCharges": {
+        "CurrencyCode": "USD",
+        "MonetaryValue": "18.75"
+      },
+      "ServiceOptionsCharges": {
+        "CurrencyCode": "USD",
+        "MonetaryValue": "0.00"
+      },
+      "TotalCharges": {
+        "CurrencyCode": "USD",
+        "MonetaryValue": "18.75"
+      },
+      "GuaranteedDelivery": {
+        "BusinessDaysInTransit": "4"
+      }
+    }
+  }
+}
